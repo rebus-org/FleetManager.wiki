@@ -25,3 +25,10 @@ next to which is a number, which is the number of poison messages currently acti
 When you navigate to the Failed Messages page, you will see a list of all currently active poison messages.
 
 ![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/failed-messages/listview.png)
+
+## Poison message details
+
+If you click on a message ID, a modal window will open up and show you the contents of the message (provided that it can be decoded by Fleet Manager*)
+
+---
+(*) Only unencrypted messages with a JSON or XML payload (correctly declared by `rbs2-content-type` header) can be decoded. Other payloads will not show up.
