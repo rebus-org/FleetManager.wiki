@@ -10,3 +10,4 @@ Fleet Manager consists of:
 
 which pretty much looks like this:
 
+![Fleet Manager overview](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/fleet-manager-overview.jpg)
