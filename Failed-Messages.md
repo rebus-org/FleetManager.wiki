@@ -1,0 +1,27 @@
+When you enable [the Fleet Manager plugin](/rebus-org/FleetManager/wiki/Concepts#plugin) in your Rebus instance(s), it will install itself as the default way of handling failed messages.
+
+This means that your ordinary dead-letter queues (named "error" by default) will no longer be used.
+
+## Delivery attemts
+
+Your normal delivery attempts will be executed as you're used to – the plugin only replaces what happens AFTER all delivery attempts are executed (possibly including 2nd level retries), and Rebus decides that the message is poisonous.
+
+## Delivery guarantee
+
+The poison message will be stored _synchronously_ in Fleet Manager upon receiving it, so it's subject to your normal _at-least-once_ semantics. Fleet Manager then does deduplication by the message ID, so it's guaranteed to be processed exactly once.
+
+## See failed messages
+
+Once one or more messages have been dead-lettered, a little red bubble will show next to the letter icon in the sidebar.
+
+![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/failed-messages/sidebar-1.png)
+
+Switching to the letter tab will reveal a menu item called "Failed Messages"
+
+![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/failed-messages/sidebar-2.png)
+
+next to which is a number, which is the number of poison messages currently active.
+
+When you navigate to the Failed Messages page, you will see a list of all currently active poison messages.
+
+![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/failed-messages/listview.png)
