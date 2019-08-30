@@ -28,7 +28,7 @@ When you navigate to the Failed Messages page, you will see a list of all curren
 
 ## Poison message details
 
-If you click on a message ID, a modal window will open up and show you the contents of the message (provided that it can be decoded by Fleet Manager*)
+If you click on a message ID, a modal window will open up and show you the contents of the message (provided that it can be decoded by Fleet Manager<sup>1</sup>)
 
 ---
-(*) Only unencrypted messages with a JSON or XML payload (correctly declared by `rbs2-content-type` header) can be decoded. Other payloads will not show up.
+1. Only unencrypted messages with a JSON or XML payload (correctly declared by `rbs2-content-type` header) can be decoded. Other payloads will not show up.
