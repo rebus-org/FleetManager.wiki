@@ -30,5 +30,20 @@ When you navigate to the Failed Messages page, you will see a list of all curren
 
 If you click on a message ID, a modal window will open up and show you the contents of the message (provided that it can be decoded by Fleet Manager<sup>1</sup>)
 
+![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/failed-messages/message-details-1.png)
+
+In case you're curious, you can inspect the headers
+
+![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/failed-messages/message-details-2.png)
+
+see the entire captured details about the exception (which is an `AggregateException` consisting of all exceptions captured from each delivery attempt)
+
+![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/failed-messages/message-details-3.png)
+
+and you can even see a sequence diagram (currently showing the 5 delivery attempts)
+
+![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/failed-messages/message-details-4.png)
+
+
 ---
 1. Only unencrypted messages with a JSON or XML payload (correctly declared by `rbs2-content-type` header) can be decoded. Other payloads will not show up.
