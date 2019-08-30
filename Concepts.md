@@ -16,3 +16,26 @@ Accounts in Fleet Manager are whatever you want them to be 🙂 they're essentia
 Typically, you want at least one Account for each environment (like development/test/staging/production) you have, but you might also want Accounts for each application you have running if they're comprised of many bus instances/queues/machines.
 
 _Each Rebus instance configured to forward events to Fleet Manager will forward its events to a specific account!_ – which one is determined by an account ID embedded in the API key you use to configure the plugin.
+
+## Plugin
+
+"The plugin" is what makes it possible for a Rebus instance to connect with Fleet Manager. You configure the plugin by installing [the Rebus.FleetManager NuGet package](https://www.nuget.org/packages/Rebus.FleetManager), and then you call the `EnableFleetManager` extension method (with at least a URL and an API key) somewhat like this
+```csharp
+Configure.With(...)
+    .(...)
+    .Options(o => o.EnableFleetManager(url, apiKey))
+    .Start();
+```
+and then that instance will report various things to Fleet Manager.
+
+## Dead-letter Queues
+
+If you've worked with Rebus before, you're probably used to having poison messages (i.e. messages that cannot be consumed due to exceptions) stored in an "error queue" (which in the literature is also known as "dead-letter queue", "poison message queue", etc.).
+
+_Fleet Manager changes that!_
+
+The plugin will, when you `EnableFleetManager`, install itself as the default way to handle poison messages in your Rebus instance. This means that messages will no longer be stored in a dead-letter queue, they will be saved in Fleet Manager instead!
+
+Poison messages are saved in Fleet Manager with an at-least-once delivery guarantee, and Fleet Manager does deduplication based on the message ID, so failed messages are guaranteed to be handled with exactly-once semantics.
+
+This means that your poison messages can be seen in Fleet Manager – and you can even return them to their source queues (or any other queue known to Fleet Manager) from the UI.
