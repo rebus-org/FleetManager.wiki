@@ -5,6 +5,7 @@ Start out
 
 Areas
 * [[Failed Messages]]
+* [[Message Auditing]]
 
 On-premise
 * [[Installation]]
