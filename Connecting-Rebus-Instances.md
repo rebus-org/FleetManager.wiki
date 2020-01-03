@@ -4,6 +4,8 @@ To get started doing that, you need to go to the account in Fleet Manager you in
 
 ![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/connecting/sidebar-1.png)
 
-The page should look like this:
+The page is very helpful and should look like this:
 
 ![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/connecting/instructions.png)
+
+It will contain step-by-step instructions on how to connect your Rebus instance to Fleet Manager.
