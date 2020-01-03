@@ -2,3 +2,8 @@ If you've read [[Introduction]], you know that each Rebus instance must connect 
 
 To get started doing that, you need to go to the account in Fleet Manager you intend to connect to, and then go to the Key Generator page found on the gear wheel tab:
 
+![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/connecting/sidebar-1.png)
+
+The page should look like this:
+
+![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/connecting/instructions.png)
