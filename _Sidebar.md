@@ -4,6 +4,7 @@ Start out
 * [[Concepts]]
 
 Areas
+* [[Connecting Rebus Instances]]
 * [[Failed Messages]]
 * [[Message Auditing]]
 
