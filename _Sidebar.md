@@ -8,7 +8,8 @@ Areas
 * [[Failed Messages]]
 * [[Message Auditing]]
 * Alerts
-  * [[Integrations]]
+  * Integrations
+    * [[Slack Integration]]
 
 On-premise
 * [[Installation]]
