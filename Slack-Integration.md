@@ -22,5 +22,5 @@ A good name for the app could be "Fleet Manager" 🙂
 
 Go to the "Incoming Webhooks" item under "Features" and ensure the "Activate Incoming Webhooks" toggle is turned ON.
 
-
+![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/alerts/incoming-webhooks.png)
 
