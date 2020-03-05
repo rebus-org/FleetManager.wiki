@@ -36,7 +36,7 @@ When you've done that, you should get a webhook URL that looks somewhat like thi
 
 Click the "Copy" button and paste the text into the appropriate text box in Fleet Manager:
 
-![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/alerts/fm-webhook.png)
+![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/alerts/fm-webhook2.png)
 
 and then click "Add Slack Integration".
 
