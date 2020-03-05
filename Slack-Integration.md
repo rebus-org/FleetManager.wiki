@@ -40,4 +40,4 @@ Click the "Copy" button and paste the text into the appropriate text box in Flee
 
 and then click "Add Slack Integration".
 
-Now this particular Slack integration will appear as a notification options when you create an alert. 
+Now this particular Slack integration will appear as a notification option when you create an alert. 
