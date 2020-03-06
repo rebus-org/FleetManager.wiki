@@ -8,6 +8,7 @@ Areas
 * [[Failed Messages]]
 * [[Message Auditing]]
 * Alerts
+  * [[Notification Groups]]
   * Integrations
     * [[Slack Integration]]
 
