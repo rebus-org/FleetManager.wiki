@@ -2,7 +2,13 @@ As Fleet Manager avoids *deleting* data in most cases (e.g. when you hide queues
 
 ## Alerts
 
-Alerts are not deleted for now. They probably will be in the future.
+### Alerts
+
+Alerts (the entries from the "Active Alerts" screen) are not deleted for now. They probably will be in the future.
+
+### Alert Rules
+
+Alert rules are never deleted, they're just made invisible when you click the X. If you've accidentally "deleted" an alerty rule, please get in touch and then we'll bring it back.
 
 ## Projections
 
