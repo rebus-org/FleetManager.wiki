@@ -11,6 +11,8 @@ Areas
   * [[Notification Groups]]
   * Integrations
     * [[Slack Integration]]
+* Data
+  * [[Scavenging]]
 
 On-premise
 * [[Installation]]
