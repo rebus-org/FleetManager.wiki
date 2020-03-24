@@ -8,7 +8,7 @@ Your normal delivery attempts will be executed as you're used to – the plugin 
 
 ## Delivery guarantee
 
-The poison message will be stored _synchronously_ in Fleet Manager upon receiving it, so it's subject to your normal _at-least-once_ semantics. Fleet Manager then does deduplication by the message ID, so it's guaranteed to be processed exactly once.
+The poison message will be stored _synchronously_ in Fleet Manager upon receiving it, so it's subject to your normal _at-least-once_ semantics. Fleet Manager then does deduplication by the source queue name and message ID, so it's guaranteed to be processed exactly once.
 
 ## See failed messages
 
