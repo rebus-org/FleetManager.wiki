@@ -17,3 +17,17 @@ Machines hidden from the application are deleted after having stayed hidden for 
 ### Failed Messages
 
 Failed messages moved to the archive are deleted after having stayed there for one month.
+
+### Bus instances
+
+Logs from individual bus instances ("bus started", "heartbeat", etc.) are deleted after one hour without any signs of activity from that instance.
+
+Should a bus instance reappear after such a period of silence, it will reappear in the application, but Fleet Manager will not know when the bus started, changed its number of workers, etc.
+
+### Account log
+
+The log of activities within an account will be kept for one month, meaning that entries older than one month are periodically deleted.
+
+### Histograms
+
+Histograms keeping track of message activity per queue/machine/bus instance are deleted after 360 days of not having tracked any activity for that entity.
