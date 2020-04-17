@@ -1,6 +1,7 @@
 To start using your own Azure AD to authenticate users for Fleet Manager, you need to go through a few steps:
 
 1. Create an App Registration
+1. Configure redirect URI
 1. Configure token type
 1. Provide IDs
 
@@ -12,15 +13,23 @@ An "App Registration" in AD is an area dedicated to one specific application, wh
 
 ![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/auth/ad.png)
 
-You don't _have_ to, but giving it a nice picture doesn't hurt.
+You don't _have_ to, but giving it a nice picture doesn't hurt. 🙂 
 
 ![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/auth/ad2.png)
 
-## 2. Configure token type
+## 2. Configure redirect URI
+
+To guarantee that it's only possible for your AD to pass tokens to pre-approved applications, you need to configure a redirect URI in your App Registration.
+
+You do that by going to the "Authentication" item and add it to the right. If you're using the cloud-hosted Fleet Manager, the redirect URI should be `https://manager.rebus.fm`. If you're hosting your Fleet Manager locally, it should be whatever root URL you're punching into the browser to load it.
+
+![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/auth/ad4.png)
+
+## 3. Configure token type
 
 When Fleet Manager then authenticates through your AD, it's important that the right kind of token is passed on to Fleet Manager.
 
-## 3. Provide IDs
+## 4. Provide IDs
 
 When it's done, you need to provide the following two IDs: Tenant ID and Client ID.
 
