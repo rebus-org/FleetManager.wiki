@@ -4,6 +4,8 @@ To start using your own Azure AD to authenticate users for Fleet Manager, you ne
 1. Configure token type
 1. Provide IDs
 
+This page will walk you through the steps.
+
 ## 1. Create an App Registration
 
 An "App Registration" in AD is an area dedicated to one specific application, which can then leverage AD to authenticate its users. It's natural then, that we start out by creating an App Registration for Fleet Manager:
