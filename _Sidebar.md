@@ -13,6 +13,8 @@ Areas
     * [[Slack Integration]]
 * Data
   * [[Scavenging]]
+* [[Authentication]]
+  * [[Azure AD Integration]]
 
 On-premise
 * [[Installation]]
