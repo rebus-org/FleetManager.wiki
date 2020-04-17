@@ -22,7 +22,7 @@ To guarantee that it's only possible for your AD to pass tokens to pre-approved 
 
 You do that by going to the "Authentication" item and locate the "Web" portion of the area to the right. 
 
-![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/auth/ad5.png)
+![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/auth/ad7.png)
 
 If you're using the cloud-hosted Fleet Manager, the redirect URI should be `https://manager.rebus.fm`. If you're hosting your Fleet Manager locally, it should be whatever root URL you're punching into the browser to load it.
 
