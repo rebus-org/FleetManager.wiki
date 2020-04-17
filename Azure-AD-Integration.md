@@ -1,8 +1,9 @@
 To start using your own Azure AD to authenticate users for Fleet Manager, you need to go through a few steps:
 
 1. Create an App Registration
-1. Configure redirect URI and token type
-1. Provide IDs
+2. Configure redirect URI and token type
+3. Provide IDs
+4. Maybe some additional stuff
 
 This page will walk you through the steps.
 
@@ -38,3 +39,33 @@ When it's done, Fleet Manager must be configured with appropriate Azure AD auth 
 ![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/auth/ad3.png)
 
 If you're on the cloud-hosted Fleet Manager, simply get in touch and we'll set it up for you. 🙂 
+
+## 4. Maybe some additional stuff
+
+When a user initially logs in using your Azure AD, there's no privileges assigned to the user. There's basically three ways to handle new users:
+
+1. Leave them without privileges
+2. Make user member of a default team
+3. Make user member of teams found by mapping Azure AD groups to Fleet Manager teams
+
+Let's walk them through.
+
+### 1. Leave them without privileges
+
+This way, the user will sign in the first time and be greeted by some empty overviews telling that the user doesn't have access to anything.
+
+After a user has signed in the first time, an already existing team administrator can then invite the user into one or more teams.
+
+### 2. Make user member of a default team
+
+When the Azure AD integration is initially set up, we can agree that newly created users are automatically added as members of a specific team. We just need to agree beforehand which team that is.
+
+### 3. Make user member of teams found by mapping Azure AD groups to Fleet Manager teams
+
+The most advanced option is that we agree beforehand which Azure AD groups should be mapped to which teams. This also requires a little bit of extra setup on your part in Azure AD. 
+
+First, you'll need to decide on which groups to create to represent team memberships in Fleet Manager. In this case, I have created a group called "fm-dev-users".
+
+![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/auth/ad8.png)
+
+![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/auth/ad9.png)
