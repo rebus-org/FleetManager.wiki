@@ -74,6 +74,10 @@ and then I have made myself a member of that group:
 
 To make it possible for Fleet Manager to learn about the group memberships, you'll need to go to your App Registration and find the "Token configuration" item, and then configure it to provide group memberships as claims passed to Fleet Manager.
 
-In the right side of the screen you click "Add groups claim"
+In the right side of the screen you click "Add groups claim" and put a checkmark next to "Security groups", and then you select that the group should be passed to Fleet Manager in the shape of the "Group ID".
 
-![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/auth/ad10.png)
+![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/auth/ad11.png)
+
+Lastly, you'll need to provide Rebus FM with information about which Azure AD group IDs should map to which Fleet Manager team. Finding the group IDs is easy enough, just go to each group and copy the "Object Id":
+
+![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/auth/ad12.png)
