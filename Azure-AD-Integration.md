@@ -68,4 +68,12 @@ First, you'll need to decide on which groups to create to represent team members
 
 ![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/auth/ad8.png)
 
+and then I have made myself a member of that group:
+
 ![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/auth/ad9.png)
+
+To make it possible for Fleet Manager to learn about the group memberships, you'll need to go to your App Registration and find the "Token configuration" item, and then configure it to provide group memberships as claims passed to Fleet Manager.
+
+In the right side of the screen you click "Add groups claim"
+
+![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/auth/ad10.png)
