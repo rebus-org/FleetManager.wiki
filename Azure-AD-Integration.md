@@ -36,7 +36,7 @@ Moreover, as shown above, you must check the "ID tokens" options, which means th
 
 When it's done, Fleet Manager must be configured with appropriate Azure AD auth settings containing the following two IDs: Tenant ID and Client ID.
 
-![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/auth/ad3.png)
+![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/auth/ad13.png)
 
 If you're on the cloud-hosted Fleet Manager, simply get in touch and we'll set it up for you. 🙂 
 
