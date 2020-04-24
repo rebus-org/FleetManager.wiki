@@ -1,3 +1,9 @@
+If you manage your the users of your organization with Azure AD, you might want to integrate that with Fleet Manager. This way, it will be much easier to manage which members of your organization can access Fleet Manager.
+
+Please NOTE that the Azure AD integration requires that your users all have usernames consisting of email addresses, and _those email addresses must (primarily) belong to a domain, which you control!_. 
+
+Usually, your organization's email addresses will be on the form `donny@biglebows.ski`, `walter@biglebows.ski`, `elduderino@biglebows.ski`, etc, meaning that the domain `biglebows.ski` is controlled by you. Your Fleet Manager AD integration would then be configured to map all of the `@biglebows.ski` email addresses to YOUR Azure AD. Exceptions CAN be made though, so if you have certain guest accounts in your AD you want to include as well, they can be put on a special whitelist. The most common case should be `something-something@yourdomain.com`, though. 🙂 
+
 To start using your own Azure AD to authenticate users for Fleet Manager, you need to go through a few steps:
 
 1. Create an App Registration
