@@ -64,8 +64,11 @@ As you can see, the installer will list all of the known Fleet Manager instances
 
 In the portion to the right, you may now configure Fleet Manager. The following settings have to be configured:
 
-* `master`: Master database connection string. Defines where teams, accounts, logins, alerts, etc. are stored.
-* `events`: Events database connection string.
+* `master`: (MongoDB) Master database connection string. Defines where teams, accounts, logins, alerts, etc. are stored.
+* `events`: (file system, Kafka) Events database connection string. This is where events from Rebus instances are buffered.
+* `views`: (MongoDB) View database connection string. Specifies where persistent projections are stored.
+* `commands`: (MongoDB) Command database connection sring. Specifies which database is used for messaging between Fleet Manager and Rebus instances.
+* `viewblobs`: (file system, Azure Storage) View blob database connection string.
 
 ### 4. Installing it as a Windows Service
 
