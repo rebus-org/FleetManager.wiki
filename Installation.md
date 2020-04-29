@@ -19,6 +19,7 @@ You install Fleet Manager by
 3. Configuring Fleet Manager
 4. Installing it as a Windows Service
 5. Starting it
+6. Creating team administrator user account
 
 The next sections will go through each of the steps mentioned.
 
@@ -95,3 +96,19 @@ prompting you for credentials of a service user account, under which you intend 
 ### 5. Starting it
 
 Just click the "Start" button. It should then start. 🙂 
+
+
+### 6. Creating team administrator user account
+
+The last step is to create a team administrator user account. Initially, there's no user accounts present in Fleet Manager, so if you navigate to it in a browser, it will look like this:
+
+![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/installation/inst-8.png)
+
+To invite someone (maybe yourself?) in as a team administrator, you need to fire up a Command Prompt and go to the `cli` directory beneath your Fleet Manager installation – in my case it was `C:\apps\fm\cli`:
+
+In here we have the Fleet Manager CLI, which you may run by invoking
+```dos
+> fm
+```
+in the prompt.
+
