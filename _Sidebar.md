@@ -2,6 +2,7 @@ Start out
 
 * [[Introduction]]
 * [[Concepts]]
+* [[Installation]]
 
 Areas
 * [[Connecting Rebus Instances]]
