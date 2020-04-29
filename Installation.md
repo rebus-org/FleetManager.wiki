@@ -34,6 +34,10 @@ Open up `fm7-installer.exe.config` in a text editor and set the `remote_repo` co
 ```
 which you can simply put in the configuration file instead of the existing, empty setting.
 
+When this is done, you can run it, and you should be greeted by a screen looking somewhat like this:
+
+![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/installation/inst-1.png)
+
 ### 2. Downloading Fleet Manager binaries to a place on the local disk
 
 ### 3. Configuring Fleet Manager
