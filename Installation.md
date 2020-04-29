@@ -89,5 +89,9 @@ Now you may press "Install" in the top right corner, which should bring up a scr
 
 ![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/installation/inst-7.png)
 
+prompting you for credentials of a service user account, under which you intend to run Fleet Manager. If you do not provide anything here, it will be running as "Local System", which should probably not be used for a real installation. It can be fine for development purposes, but your production Fleet Manager should be run as a service user account whose privileges can then be adjusted appropriately.
+
 
 ### 5. Starting it
+
+Just click the "Start" button. It should then start. 🙂 
