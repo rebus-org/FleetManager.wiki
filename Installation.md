@@ -110,5 +110,76 @@ In here we have the Fleet Manager CLI, which you may run by invoking
 ```dos
 > fm
 ```
-in the prompt.
+in the prompt. On my machine it looked like this:
 
+![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/installation/inst-9.png)
+
+If you then run it with the `list-env` command, it should list all of the available environments:
+```dos
+> fm list-env
+```
+On my machine it yielded the following output:
+```
++-------------+--------------------------+---------------------+-------------------------+--------+
+| Environment | ApiUrl                   | StagingApiUrlOrNull | UiUrl                   | HasKey |
++-------------+--------------------------+---------------------+-------------------------+--------+
+| local       | http://mhg-pc:11011//api |                     | http://mhg-pc:11011//ui | True   |
++-------------+--------------------------+---------------------+-------------------------+--------+
+```
+which means that the FM CLI knows of an environment called `local`.
+
+Another fun FM CLI command is `poke`, which will issue a couple of test requests against Fleet Manager:
+```dos
+> fm poke
+```
+On my machine it yielded the following output:
+```
+The following required parameters are missing:
+
+    -env - Specifies which environment to work on. Determines which settings are picked up from the configuration file. (ENV)
+```
+which is because the FM CLI does not know which environment to poke. Almost all FM CLI commands require the `env` parameter to be set, but since it's capable of picking it up from an environment variable, we can simply
+```dos
+> set env=local
+```
+and then we can
+```dos
+> fm poke
+```
+which now yields the following output:
+```
+   __ _         _
+  / _| |___ ___| |_ _ __  __ _ _ _  __ _ __ _ ___ _ _
+ |  _| / -_) -_)  _| '  \/ _` | ' \/ _` / _` / -_) '_|
+ |_| |_\___\___|\__|_|_|_\__,_|_||_\__,_\__, \___|_|
+                                        |___/
+
+GET http://mhg-pc:11011//api/poke?check-key=true => OK (200, 49 ms)
+{
+  "status": "OK :)",
+  "message": "Hello there :) this is the API that Rebus endpoints can talk to",
+  "serverTime": "2020-04-29T09:50:39.5110725+02:00",
+  "assembly": "FleetManager.Api",
+  "version": "3.3.2.0",
+  "service": "api"
+}
+GET http://mhg-pc:11011//ui/poke?check-key=true => OK (200, 2 ms)
+{
+  "status": "OK :)",
+  "message": "Hello there :) this is the UI API",
+  "serverTime": "2020-04-29T09:50:39.628747+02:00",
+  "assembly": "FleetManager.UI",
+  "version": "3.3.2.0",
+  "service": "ui"
+}
+```
+
+This means that FM CLI could successfully connect to FM, and furthermore its administration key was approved – everything is `OK :)`.
+
+So now we're ready to invite outselves in – we do that by issuing a command like this:
+```dos
+> fm invite -email mogens@rebus.fm -name "A Team"
+```
+which will send appropriate invitation emails to `mogens@rebus.fm`, setting up the user account as an administrator of a team named "A Team".
+
+The rest of your Fleet Manager installation can be managed using Fleet Manager itself.
