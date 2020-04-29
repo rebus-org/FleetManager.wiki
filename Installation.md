@@ -58,8 +58,14 @@ When that has been done, the folder `C:\apps\fm` will be registered in the insta
 
 ![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/installation/inst-4.png)
 
+As you can see, the installer will list all of the known Fleet Manager instances in the list to the left. If the list is lost somehow, you can always start over and add an existing Fleet Manager instance to be managed by clicking the "Add" button.
 
 ### 3. Configuring Fleet Manager
+
+In the portion to the right, you may now configure Fleet Manager. The following settings have to be configured:
+
+* `master`: Master database connection string. Defines where teams, accounts, logins, alerts, etc. are stored.
+* `events`: Events database connection string.
 
 ### 4. Installing it as a Windows Service
 
