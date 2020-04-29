@@ -69,7 +69,25 @@ In the portion to the right, you may now configure Fleet Manager. The following 
 * `views`: (MongoDB) View database connection string. Specifies where persistent projections are stored.
 * `commands`: (MongoDB) Command database connection sring. Specifies which database is used for messaging between Fleet Manager and Rebus instances.
 * `viewblobs`: (file system, Azure Storage) View blob database connection string.
+* `auditlog`: (file system) User action audit log directory.
+* `license`: License key. You need to get in touch with Rebus FM to get this one.
+
+and more. Please note that you may press "Validate" at any time to have the installer look if the values look sensible.
+
+When the configuration looks good, you can press "Save", which will cause Fleet Manager's configuration file to be updated (in this case residing in `C:\apps\fm\FleetManager.WindowsService.exe.config` – a backup will be automatically created on each save).
+
+When you save the configuration the first time, you will be greeted by the following message:
+
+![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/installation/inst-6.png)
+
+which means that the management CLI has been confgured to manage your Fleet Manager installation.
+
 
 ### 4. Installing it as a Windows Service
+
+Now you may press "Install" in the top right corner, which should bring up a screen like this:
+
+![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/installation/inst-7.png)
+
 
 ### 5. Starting it
