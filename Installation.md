@@ -24,6 +24,16 @@ The next sections will go through each of the steps mentioned.
 
 ### 1. Getting the installer, configuring, and running it
 
+Talk to Rebus FM. There's no way of downloading the installer anywhere right now, so you'll have to get in touch to get it.
+
+It's most likely in a ZIP file named something like `fm-installer-1.2.0.zip`. Extract it to a location on your disk, e.g. `C:\apps\fm-installer`.
+
+Open up `fm7-installer.exe.config` in a text editor and set the `remote_repo` connection string to the one handed to you from Rebus FM. It may come in the form of this XML:
+```xml
+    <add name="remote_repo" connectionString="blablablaallkindsoffunnystuffinhere" />
+```
+which you can simply put in the configuration file instead of the existing, empty setting.
+
 ### 2. Downloading Fleet Manager binaries to a place on the local disk
 
 ### 3. Configuring Fleet Manager
