@@ -12,4 +12,22 @@ Fleet Manager comes in the form of a Windows Service with an embedded web server
 
 ## Installation guide
 
-You install Fleet Manager by getting a hold of the installer. It's a small WPF program that makes it easier to download, configure, and install the program.
+You install Fleet Manager by
+
+1. Getting the installer, configuring, and running it
+2. Downloading Fleet Manager binaries to a place on the local disk
+3. Configuring Fleet Manager
+4. Installing it as a Windows Service
+5. Starting it
+
+The next sections will go through each of the steps mentioned.
+
+### 1. Getting the installer, configuring, and running it
+
+### 2. Downloading Fleet Manager binaries to a place on the local disk
+
+### 3. Configuring Fleet Manager
+
+### 4. Installing it as a Windows Service
+
+### 5. Starting it
