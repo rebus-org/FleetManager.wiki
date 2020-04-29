@@ -38,7 +38,26 @@ When this is done, you can run it, and you should be greeted by a screen looking
 
 ![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/installation/inst-1.png)
 
+If you then click the "Download/Extract" button, the installer will list all binaries currently available to you. Binaries are residing in Azure Blob Storage and must be downloaded to the installer's local storage to be installable.
+
+
+
 ### 2. Downloading Fleet Manager binaries to a place on the local disk
+
+You simply do that by clicking "Download" next to the version you intend to install.
+
+![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/installation/inst-2.png)
+
+When you do that, the button changes to "Extract"
+
+![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/installation/inst-3.png)
+
+which you may then click to extract the binaries to a location on your disk. In this example, I selected the folder `C:\apps\fm`, which I created as a new empty folder.
+
+When that has been done, the folder `C:\apps\fm` will be registered in the installer as a Fleet Manager instance. It should look somewhat like this:
+
+![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/installation/inst-4.png)
+
 
 ### 3. Configuring Fleet Manager
 
