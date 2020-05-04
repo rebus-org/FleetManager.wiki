@@ -31,7 +31,11 @@ You do that by going to the "Authentication" item and locate the "Web" portion o
 
 ![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/auth/ad7.png)
 
-If you're using the cloud-hosted Fleet Manager, the redirect URI should be `https://manager.rebus.fm`. If you're hosting your Fleet Manager locally, it should be whatever root URL you're punching into the browser to load it.
+If you're using the cloud-hosted Fleet Manager, the redirect URI should be 
+```
+https://manager.rebus.fm
+```
+If you're hosting your Fleet Manager locally, it should be whatever root URL you're punching into the browser to load it.
 
 ![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/auth/ad6.png)
 
