@@ -2,6 +2,21 @@ When you enable [the Fleet Manager plugin](/rebus-org/FleetManager/wiki/Concepts
 
 This means that your ordinary dead-letter queues (named "error" by default) will no longer be used.
 
+While this is the default behavior, it's possible to customize this by setting another dead-lettering strategy in the settings passed to the plugin:
+```csharp
+var settings = new FleetManagerSettings(deadLetteringStrategy: DeadLetteringStrategy.StoreInFleetManager);
+
+Configure.With(...)
+    .(...)
+    .Options(o => o.EnableFleetManager(..., settings))
+    .Start();
+```
+where `DeadLetteringStrategy` can be one of the following:
+
+* `StoreInFleetManager` (default): Means that failed messages are stored in Fleet Manager
+* `StoreInErrorQueue`: Failed messages are stored in an ordinary message queue (this is the default when not using the plugin)
+* `StoreInFleetManagerAndErrorQueue`: Combination of the two options above, meaning that a failed message can be found in both places
+
 ## Delivery attemts
 
 Your normal delivery attempts will be executed as you're used to – the plugin only replaces what happens AFTER all delivery attempts are executed (possibly including 2nd level retries), and Rebus decides that the message is poisonous.
