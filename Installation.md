@@ -1,14 +1,14 @@
 This guide is about doing an on-premise installation of Fleet Manager, i.e. how to install it on a machine in your own hosting center.
 
-Fleet Manager comes in the form of a Windows Service with an embedded web server.
+Fleet Manager comes in the form of a self-contained 64 bit Windows executable. It's based on ASP.NET Core, so its main executable is an .exe, which is also capable of being served from an IIS or as an Azure App Service application. Moreover, it has Windows Service integration and is self-installable via the command line.
 
 ## Requirements
 
 * Server with a minimum of 8 GB ram, preferably 16 GB.
-* .NET runtime capable of running .NET 4.6.2 (will be a self-contained .NET Core app soon).
+* .NET runtime capable of running .NET 4.6.2 required for installation (only for the installer – Fleet Manager itself is self-contained).
 * Access to MongoDB server or Microsoft SQL Server.
 * Access to local file system.
-* Message Queueing (MSMQ) enabled (not required – can use the local file system instead).
+* Message Queueing (MSMQ) enabled, access to file system, or Azure Service Bus for messaging.
 
 ## Installation guide
 
