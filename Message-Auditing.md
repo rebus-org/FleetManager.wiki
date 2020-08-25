@@ -17,6 +17,8 @@ Configure.With(...)
 ```
 where `MessageAuditingLevel.Full` is the setting to make note of, as it defaults to `MessageAuditingLevel.Meta`, which does NOT include message payloads.
 
+Setting the auditing level to `MessageAuditingLevel.Meta` simply means that Fleet Manager gets to record the headers of all successfully handled messages, which it can use to construct a sequence diagram to show on a failed message.
+
 ## Data ingestion
 
 Once one or more connected Rebus instances have their message auditing level set to FULL, they will start forwarding message payloads to Fleet Manager.
