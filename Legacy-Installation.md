@@ -1,6 +1,6 @@
 ## (LEGACY) Installation guide
 
-> This guide applies to Fleet Manager versions up to and including v3.
+> ⚠ This guide applies to Fleet Manager versions up to and including v3.
 
 You install Fleet Manager by
 
