@@ -7,8 +7,7 @@ Fleet Manager comes in the form of a self-contained 64 bit Windows executable. I
 ## Requirements
 
 * Server with a minimum of 8 GB ram, preferably 16 GB.
-* .NET runtime capable of running .NET 4.6.2 required for installation (only for the installer – Fleet Manager itself is self-contained).
-* Access to MongoDB server or Microsoft SQL Server.
+* Access to MongoDB server OR Microsoft SQL Server.
 * Access to local file system.
-* Message Queueing (MSMQ) enabled, access to file system, or Azure Service Bus for messaging.
+* Message Queueing (MSMQ) enabled OR access to file system OR Azure Service Bus for messaging.
 
