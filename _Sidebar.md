@@ -18,4 +18,5 @@ Areas
 
 On-premise
 * [[Installation]]
+  * [[Legacy Installation]]
 * [[Logging]]
