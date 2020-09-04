@@ -6,7 +6,7 @@ Fleet Manager comes in the form of a self-contained 64 bit Windows executable. I
 
 Here's how to install it:
 
-1. [Download the installer CLI](#Download-the-installer-CLI)
+1. [Download the installer CLI](#1-download-the-installer-cli)
 1. Use installer CLI to download the most recent Fleet Manager binaries
 1. Use installer CLI to extract the downloaded binary to a location on your machine
 1. Use installer CLI to configure your local installation
