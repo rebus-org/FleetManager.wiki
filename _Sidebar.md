@@ -17,6 +17,7 @@ Areas
   * [[Azure AD Integration]]
 
 On-premise
+* [[Configuration Files]]
 * [[Installation]]
   * [[Legacy Installation]]
 * [[Logging]]
