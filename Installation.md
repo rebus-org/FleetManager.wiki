@@ -8,9 +8,9 @@ Here's how to install it:
 
 1. [Download the installer CLI](#1-download-the-installer-cli)
 1. [Use installer CLI to download the most recent Fleet Manager binaries](#2-use-installer-cli-to-download-the-most-recent-fleet-manager-binaries)
-1. [Use installer CLI to extract the downloaded binary to a location on your machine](3-use-installer-cli-to-extract-the-downloaded-binary-to-a-location-on-your-machine)
-1. [Use installer CLI to configure your local installation](4-use-installer-cli-to-configure-your-local-installation)
-1. [Use installer CLI to register it as a Windows Service](5-use-installer-cli-to-register-it-as-a-windows-service)
+1. [Use installer CLI to extract the downloaded binary to a location on your machine](#3-use-installer-cli-to-extract-the-downloaded-binary-to-a-location-on-your-machine)
+1. [Use installer CLI to configure your local installation](#4-use-installer-cli-to-configure-your-local-installation)
+1. [Use installer CLI to register it as a Windows Service](#5-use-installer-cli-to-register-it-as-a-windows-service)
 
 On this page, we'll go through the steps in greater detail... but first, a few words about the
 
