@@ -231,3 +231,50 @@ You can read more about the configuration files on the page about [[Configuratio
 
 
 ### 4. Use installer CLI to register it as a Windows Service
+
+When you are fairly certain that you've configured everything correctly, you can register Fleet Manager as a Windows Service by using the installer.
+
+> ⚠ An elevated command prompt is required to do this, as it will register Fleet Manager in Windows Service Control.
+
+First, ensure that the `fmpath` environment variable is pointing to your Fleet Manager installation
+```dos
+> set fmpath=C:\apps\fleetmanager
+```
+
+and then use the `install` command like this:
+
+```dos
+> fm-installer.exe install
+   __ _         _
+  / _| |___ ___| |_ _ __  __ _ _ _  __ _ __ _ ___ _ _
+ |  _| / -_) -_)  _| '  \/ _` | ' \/ _` / _` / -_) '_|
+ |_| |_\___\___|\__|_|_|_\__,_|_||_\__,_\__, \___|_|
+   INSTALLER                            |___/
+
+Running
+
+    C:\apps\fleetmanager\FleetManager.WebApp.exe install
+
+ /Registering Windows Service 'FleetManager' with binPath=C:\apps\fleetmanager\FleetManager.WebApp.exe
+[SC] CreateService SUCCESS
+```
+
+If you want to remove it again, simply use the `uninstall` command:
+
+```dos
+> fm-installer.exe uninstall
+   __ _         _
+  / _| |___ ___| |_ _ __  __ _ _ _  __ _ __ _ ___ _ _
+ |  _| / -_) -_)  _| '  \/ _` | ' \/ _` / _` / -_) '_|
+ |_| |_\___\___|\__|_|_|_\__,_|_||_\__,_\__, \___|_|
+   INSTALLER                            |___/
+
+Running
+
+    C:\apps\fleetmanager\FleetManager.WebApp.exe uninstall
+
+ \Unregistering Windows Service 'FleetManager'
+[SC] DeleteService SUCCESS
+```
+
+and that's basically it! 🙂
