@@ -74,7 +74,7 @@ The configuration file is residing next to `FleetManager.WebApp.exe`, which is t
 
 Here's an example, including comments:
 
-```json
+```
 {
   "AppSettings": {
     // master encryption key - used to generate all tokens and keys in Fleet Manager
