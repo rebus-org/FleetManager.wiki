@@ -118,7 +118,86 @@ which means that you're good to go 🙂
 
 ### 2. Use installer CLI to download the most recent Fleet Manager binaries
 
+Open up a console in the directory where you've unzippe the Fleet Manager installer and use the `list` command to list all of the available binaries:
+```dos
+> fm-installer.exe list
+   __ _         _
+  / _| |___ ___| |_ _ __  __ _ _ _  __ _ __ _ ___ _ _
+ |  _| / -_) -_)  _| '  \/ _` | ' \/ _` / _` / -_) '_|
+ |_| |_\___\___|\__|_|_|_\__,_|_||_\__,_\__, \___|_|
+   INSTALLER                            |___/
 
+Loading list of remote binaries...
++---------------+---------+----------+----------+---------+
+| Name          | Version | Size     | IsRemote | IsLocal |
++---------------+---------+----------+----------+---------+
+| fm-4.0.27.zip | 4.0.27  | 84,81 MB | X        |         |
+| fm-4.0.26.zip | 4.0.26  | 84,81 MB | X        | X       |
+| fm-4.0.25.zip | 4.0.25  | 84,81 MB | X        | X       |
+| fm-4.0.24.zip | 4.0.24  | 84,81 MB | X        |         |
+| fm-4.0.23.zip | 4.0.23  | 84,81 MB | X        | X       |
++---------------+---------+----------+----------+---------+
+
+(search returned 17 results - only showing the newest 5)
+```
+
+As you might have guessed by now from the Xs in the `IsRemote`/`IsLocal` columns, a Fleet Manager binary can be available in a remote repository, and it can be made available in the installer's local cache.
+
+Let's just go ahead and install the most recent binary into a suitable location on the hard drive, e.g. `C:\apps\fleetmanager` – we do that with the `extract` command – but first, let's try executing the command without any arguments:
+```dos
+> fm-installer extract
+   __ _         _
+  / _| |___ ___| |_ _ __  __ _ _ _  __ _ __ _ ___ _ _
+ |  _| / -_) -_)  _| '  \/ _` | ' \/ _` / _` / -_) '_|
+ |_| |_\___\___|\__|_|_|_\__,_|_||_\__,_\__, \___|_|
+   INSTALLER                            |___/
+
+The following required parameters are missing:
+
+    -fmpath - Specifies which path to install to. Please point to an empty or a non-existent directory. (ENV)
+
+The following optional parameters are also available:
+
+    -version - Explicitly specifies which version to install. Default is to install the latest.
+
+Invoke with -help <command> to get help for each command.
+
+Exit code: -1
+```
+
+As you can see above, the command expects the `fmpath` parameter to be set, and it also supports an optional `version` parameter, which may be used if you're interested in explicitly picking out a version to extract.
+
+> ❗ Look carefully at the CLI output above – see the `(ENV)` string next to the `fmpath` parameter documentation? It means that the installer _can automatically pick up the value from the environment_, so if you `set fmpath=<some-path>`, then it will use that automatically throughout all commands that accept the parameter!
+>
+> We are going to use that from now on, so please `set fmpath=C:\apps\fleetmanager` (or wherever you intend to install it). Don't worry, when you `set <parameter>=<value>`, the value is not stored anywhere, it's just added to the environment of the console window you're currently in.
+
+So, let's set the variable and use the `extract` command:
+
+```dos
+> set fmpath=C:\apps\fleetmanager
+
+> fm-installer extract
+```
+On my machine, it looked like this:
+```dos
+  __ _         _
+  / _| |___ ___| |_ _ __  __ _ _ _  __ _ __ _ ___ _ _
+ |  _| / -_) -_)  _| '  \/ _` | ' \/ _` / _` / -_) '_|
+ |_| |_\___\___|\__|_|_|_\__,_|_||_\__,_\__, \___|_|
+   INSTALLER                            |___/
+
+Loading list of remote binaries...
+Creating directory C:\apps\fleetmanager
+Extracting Fleet Manager 4.0.27 into C:\apps\fleetmanager
+Downloading fm-4.0.27.zip (84,81 MB)...   100 %
+Unzipping fm-4.0.27.zip into C:\apps\fleetmanager...   100 %
+Binary successfully extracted
+Would you like to run the configuration wizard? (y/n)
+```
+
+If you read through the console output above, you can see that the binaries were already extracted into `C:\apps\fleetmanager`, and now the installer is offering to start the configuration wizard.
+
+We COULD accept that by pressing Y, but let's just press N for now and execute the wizard in a separate step.
 
 ### 3. Use installer CLI to extract the downloaded binary to a location on your machine
 
