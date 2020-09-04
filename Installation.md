@@ -120,7 +120,7 @@ which means that you're good to go 🙂
 
 ### 2. Use installer CLI to extract the downloaded binary to a location on your machine
 
-Open up a console in the directory where you've unzippe the Fleet Manager installer and use the `list` command to list all of the available binaries:
+Open up a console in the directory where you've unzipped the Fleet Manager installer and use the `list` command to list all of the available binaries:
 ```dos
 > fm-installer.exe list
    __ _         _
