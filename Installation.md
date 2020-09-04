@@ -31,10 +31,20 @@ Here goes – first, you'll need to
 
 ### 1. Download the installer CLI
 
+Here's a link to the installers: https://github.com/rebus-org/FleetManager/tree/master/installers – download the most recent one, and unzip it to a location on the machine you intend to install Fleet Manager on.
+
+
+
 ### 2. Use installer CLI to download the most recent Fleet Manager binaries
+
+
 
 ### 3. Use installer CLI to extract the downloaded binary to a location on your machine
 
+
+
 ### 4. Use installer CLI to configure your local installation
+
+
 
 ### 5. Use installer CLI to register it as a Windows Service
