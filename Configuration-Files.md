@@ -75,4 +75,55 @@ The configuration file is residing next to `FleetManager.WebApp.exe`, which is t
 Here's an example, including comments:
 
 ```json
+{
+  "AppSettings": {
+    // master encryption key - used to generate all tokens and keys in Fleet Manager
+    "masterkey": "OJcmF(..long key..)Gnj/USQ==",
+    // configures where log output should go - MUST include a file name
+    "logpath": "c:\\logs\\fm\\log.txt",
+    // configures a filter for the minimum level that log output must have to be included in the log file
+    "loglevel": "Information",
+    // configures SMTP settings
+    "smtp": {
+      // set to a) a hostname of an SMTP server, or b) a directory path of a local email pickup directory
+      "host": "c:\\data\\fm\\emails",
+      "port": 25,
+      "user": "",
+      "pass": "",
+      "tlsenabled": true
+    },
+    // configures which URL Fleet Manager should listen on
+    "listenUrl": "http://MHG-PC:11011",
+    // if the URL above is HTTPS, you must point to a .PFX file with a server certificate
+    "certPath": "",
+    // optionally providing a password, if one was used during the export
+    "certPass": "",
+    // configures the URL which Fleet Manager can be accessed on from the outside
+    "url": "http://MHG-PC:11011",
+    // configures where the API is running (will almost always be the value of the previous setting with /api appended)
+    "apiUrl": "http://MHG-PC:11011/api",
+    // configures the topic used for ingesting events
+    "kafkatopic": "fmevents",
+    // the license document provided to you by Rebus FM
+    "license": {
+      "Document": {
+        "Id": "utu483tu8493u8794758439758493789",
+        "Licensee": {
+          "Name": "Your Company Name",
+          "Vat": "CC-48398235t74tm74"
+        },
+        "IssuedOn": "20190523"
+      },
+      "Signature": "4mt85n85ny5m74m5hm5hg758hg758h4g785h47ghhy=="
+    }
+  },
+  "ConnectionStrings": {
+    "events": "c:\\data\\fm\\events",
+    "master": "mongodb://localhost/fm-local-master",
+    "views": "mongodb://localhost/fm-local-views",
+    "commands": "mongodb://localhost/fm-local-commands",
+    "viewblobs": "c:\\data\\fm\\blobs",
+    "servicebus": "c:\\data\\fm\\bus"
+  }
+}
 ```
