@@ -206,6 +206,28 @@ We COULD accept that by pressing Y, but let's just press N for now and execute t
 
 ### 3. Use installer CLI to configure your local installation
 
+First, ensure that the `fmpath` variable points to the Fleet Manager installation you wish to configure (e.g. `C:\apps\fleetmanager`):
+```dos
+> set fmpath=C:\apps\fleetmanager
+```
+
+Now, let's start the configuration wizard:
+```dos
+> fm-installer wizard
+```
+
+The wizard will guide you though a bunch of steps, where you select various options and configuration values.
+
+The result of this process is simply that these two files are created/updated:
+
+1. `/appsettings.json`
+1. `/cli/fm.appsettings.json`
+
+(both relative to the root of the selected installation directory, e.g. `C:\apps\fleetmanager`).
+
+In most cases, it will help you configure all of the necessary settings. After having done that, please open up both of the files in a text editor and inspect them to verify that the configuration values are correct.
+
+You can read more about the configuration files on the page about [[Configuration Files]]
 
 
 ### 4. Use installer CLI to register it as a Windows Service
