@@ -7,10 +7,9 @@ Fleet Manager comes in the form of a self-contained 64 bit Windows executable. I
 Here's how to install it:
 
 1. [Download the installer CLI](#1-download-the-installer-cli)
-1. [Use installer CLI to download the most recent Fleet Manager binaries](#2-use-installer-cli-to-download-the-most-recent-fleet-manager-binaries)
-1. [Use installer CLI to extract the downloaded binary to a location on your machine](#3-use-installer-cli-to-extract-the-downloaded-binary-to-a-location-on-your-machine)
-1. [Use installer CLI to configure your local installation](#4-use-installer-cli-to-configure-your-local-installation)
-1. [Use installer CLI to register it as a Windows Service](#5-use-installer-cli-to-register-it-as-a-windows-service)
+1. [Use installer CLI to extract the downloaded binary to a location on your machine](#2-use-installer-cli-to-extract-the-downloaded-binary-to-a-location-on-your-machine)
+1. [Use installer CLI to configure your local installation](#3-use-installer-cli-to-configure-your-local-installation)
+1. [Use installer CLI to register it as a Windows Service](#4-use-installer-cli-to-register-it-as-a-windows-service)
 
 On this page, we'll go through the steps in greater detail... but first, a few words about the
 
@@ -116,7 +115,10 @@ Loading list of remote binaries...
 ```
 which means that you're good to go 🙂
 
-### 2. Use installer CLI to download the most recent Fleet Manager binaries
+
+
+
+### 2. Use installer CLI to extract the downloaded binary to a location on your machine
 
 Open up a console in the directory where you've unzippe the Fleet Manager installer and use the `list` command to list all of the available binaries:
 ```dos
@@ -199,12 +201,11 @@ If you read through the console output above, you can see that the binaries were
 
 We COULD accept that by pressing Y, but let's just press N for now and execute the wizard in a separate step.
 
-### 3. Use installer CLI to extract the downloaded binary to a location on your machine
 
 
 
-### 4. Use installer CLI to configure your local installation
+### 3. Use installer CLI to configure your local installation
 
 
 
-### 5. Use installer CLI to register it as a Windows Service
+### 4. Use installer CLI to register it as a Windows Service
