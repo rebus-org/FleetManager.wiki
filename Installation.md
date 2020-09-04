@@ -33,7 +33,88 @@ Here goes – first, you'll need to
 
 Here's a link to the installers: https://github.com/rebus-org/FleetManager/tree/master/installers – download the most recent one, and unzip it to a location on the machine you intend to install Fleet Manager on.
 
+When you've unzipped it, open up a console in the directory it's in, e.g. `C:\apps\fminstaller`, and try invoking it with the `fm-installer`
+```dos
+C:\apps\fminstaller> fm-installer
+```
+which should yield an output similar to this:
+```dos
+   __ _         _
+  / _| |___ ___| |_ _ __  __ _ _ _  __ _ __ _ ___ _ _
+ |  _| / -_) -_)  _| '  \/ _` | ' \/ _` / _` / -_) '_|
+ |_| |_\___\___|\__|_|_|_\__,_|_||_\__,_\__, \___|_|
+   INSTALLER                            |___/
 
+Please invoke with a command - the following commands are available:
+
+    Service:
+
+      install - Registers Fleet Manager with Windows Service Control
+      uninstall - Unregisters Fleet Manager from Windows Service Control
+
+    Installation:
+
+      extract - Extracts Fleet Manager binaries into the specified path
+      list - Lists available Fleet Manager binaries
+      update - Updates an already-existing Fleet Manager installation
+
+    Configuration:
+
+      wizard - Starts the configuration wizard
+
+Invoke with -help <command> to get help for each command.
+
+Exit code: -1
+```
+
+Now you're ALMOST ready to start installing Fleet Manager, you only need to configure it with the license provided to you by Rebus FM. It will ask you for this the first time you run a command that requires it, so let's just do that now by trying to list all of the Fleet Manager binaries available to us:
+
+```dos
+> fm-installer list
+```
+should result in output similar to this:
+```dos
+   __ _         _
+  / _| |___ ___| |_ _ __  __ _ _ _  __ _ __ _ ___ _ _
+ |  _| / -_) -_)  _| '  \/ _` | ' \/ _` / _` / -_) '_|
+ |_| |_\___\___|\__|_|_|_\__,_|_||_\__,_\__, \___|_|
+   INSTALLER                            |___/
+
+A configuration file could not be found at the following path:
+
+    C:\apps\fminstaller\fminstaller.appsettings.json
+
+You will need a configuration file with a valid Fleet Manager license document to run this.
+
+Would you like to create a configuration file now? (y/n)
+```
+
+Please press Y and then copy/paste the single-line license string in. When you've done that, try
+```dos
+> fm-installer list
+```
+again – this time, the output should be similar to this:
+```dos
+   __ _         _
+  / _| |___ ___| |_ _ __  __ _ _ _  __ _ __ _ ___ _ _
+ |  _| / -_) -_)  _| '  \/ _` | ' \/ _` / _` / -_) '_|
+ |_| |_\___\___|\__|_|_|_\__,_|_||_\__,_\__, \___|_|
+   INSTALLER                            |___/
+
+Loading list of remote binaries...
++---------------+---------+----------+----------+---------+
+| Name          | Version | Size     | IsRemote | IsLocal |
++---------------+---------+----------+----------+---------+
+| fm-4.0.27.zip | 4.0.27  | 84,81 MB | X        |         |
+| fm-4.0.26.zip | 4.0.26  | 84,81 MB | X        | X       |
+| fm-4.0.25.zip | 4.0.25  | 84,81 MB | X        | X       |
+| fm-4.0.24.zip | 4.0.24  | 84,81 MB | X        |         |
+| fm-4.0.23.zip | 4.0.23  | 84,81 MB | X        | X       |
++---------------+---------+----------+----------+---------+
+
+(search returned 17 results - only showing the newest 5)
+```
+which means that you're good to go 🙂
 
 ### 2. Use installer CLI to download the most recent Fleet Manager binaries
 
