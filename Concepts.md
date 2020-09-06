@@ -28,6 +28,8 @@ Configure.With(...)
 ```
 and then that instance will report various things to Fleet Manager.
 
+You can read more about configuring the plugin here: [[Configuring the Fleet Manager Plugin]]
+
 ## Dead-letter Queues
 
 If you've worked with Rebus before, you're probably used to having poison messages (i.e. messages that cannot be consumed due to exceptions) stored in an "error queue" (which in the literature is also known as "dead-letter queue", "poison message queue", etc.).
