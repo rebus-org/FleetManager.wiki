@@ -9,3 +9,5 @@ The page is very helpful and should look like this:
 ![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/connecting/instructions.png)
 
 It will contain step-by-step instructions on how to connect your Rebus instance to Fleet Manager.
+
+You may want to read the page about [[Configuring the Fleet Manager Plugin]]
