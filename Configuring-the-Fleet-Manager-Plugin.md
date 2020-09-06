@@ -37,7 +37,7 @@ Configure.With(...)
 The constructor of `FleetManagerSettings` has default parameters for all of the defaults, and you may then set any of them if you like. The following parameters are available:
 
 * `enableDiagnosticLogging` (default: `false`): Enable super-verbose logging of things that happen internally in the plugin.
-* `fileBufferDirectoryOrNull` (default: `.\fm_buff`): Configures the path to a directory which will be used as a durable buffer for Fleet Manager communication(*). Setting this to `null` will disable disk buffering.
+* `fileBufferDirectoryOrNull` (default: `.\fm_buff`): Configures the path to a directory which will be used as a durable buffer for Fleet Manager communication. Setting this to `null` will disable disk buffering(*).
 * `sagaAuditingLevel` (default: `SagaAuditingLevel.Full`): Specifies the level of auditing for saga data. Can be set to `SagaAuditingLevel.Full` (a full snapshot is taken of each saga revision), `SagaAuditingLevel.Meta` (only metadata about each revision is recorded), or `SagaAuditingLevel.None` (no information about saga revisions will be sent to Fleet manager).
 * `messageAuditingLevel` (default: `MessageAuditingLevel.Meta`): Configures how much information should be recorded about handled messages. Can be set to `MessageAuditingLevel.Meta` (meaning that only headers of handles messages are sent), or `MessageAuditingLevel.Full` (meaning that all messages successfully handled by that Rebus instance get recorded in Fleet Manager).
 * `failedMessageLogLevel` (default: `LogLevel.Info`): Configures the log level that the plugin should use when logging that it has moved a failed message to Fleet Manager. Options are the usual `LogLevel.Debug`, `LogLevel.Info`, `LogLevel.Warn`, and `LogLevel.Error`.
