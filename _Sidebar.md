@@ -5,6 +5,7 @@ Start out
 
 Areas
 * [[Connecting Rebus Instances]]
+* [[Configuring the Fleet Manager Plugin]]
 * [[Failed Messages]]
 * [[Message Auditing]]
 * Alerts
