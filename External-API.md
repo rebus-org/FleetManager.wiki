@@ -13,12 +13,15 @@ To get started using the API, you'll need an access token, which may be generate
 using var client = new HttpClient
 {
     BaseAddress = new Uri("https://manager.rebus.fm"),
-    DefaultRequestHeaders = { Authorization = new AuthenticationHeaderValue("Bearer", accessToken) }
+    DefaultRequestHeaders = { Authorization = new AuthenticationHeaderValue("Bearer", AccessToken) }
 };
 
-var json = await client.GetStringAsync($"ui/external/failed-messages/counts?accountId={HttpUtility.UrlEncode(accountId)}");
+var uri = $"ui/external/failed-messages/counts?accountId={HttpUtility.UrlEncode(accountId)}";
+var json = await client.GetStringAsync(uri);
 
 var response = JObject.Parse(json);
 
+// do stuff with the response here 🙂 – in this example, it could be this:
+// {"active": 5, "archived": 221}
 ```
 assuming that `accessToken` and `accountId` are variables with appropriate values.
