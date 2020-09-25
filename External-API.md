@@ -13,7 +13,7 @@ To get started using the API, you'll need an access token, which may be generate
 using var client = new HttpClient
 {
     BaseAddress = new Uri("https://manager.rebus.fm"),
-    DefaultRequestHeaders = { Authorization = new AuthenticationHeaderValue("Bearer", AccessToken) }
+    DefaultRequestHeaders = { Authorization = new AuthenticationHeaderValue("Bearer", accessToken) }
 };
 
 var uri = $"ui/external/failed-messages/counts?accountId={HttpUtility.UrlEncode(accountId)}";
