@@ -16,6 +16,7 @@ Areas
   * [[Scavenging]]
 * [[Authentication]]
   * [[Azure AD Integration]]
+* [[External API]]
 
 On-premise
 * [[Configuration Files]]
