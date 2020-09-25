@@ -25,3 +25,5 @@ var response = JObject.Parse(json);
 // {"active": 5, "archived": 221}
 ```
 assuming that `accessToken` and `accountId` are variables with appropriate values.
+
+If you want to "hit the ground running" in using the external API, you might want to check out the terrific [NSwag](https://github.com/RicoSuter/NSwag) project – it has a code generator, which you may use to generate a strongly-typed .NET client library from Fleet Manager's swagger.json link.
