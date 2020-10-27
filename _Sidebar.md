@@ -14,6 +14,7 @@ Areas
     * [[Slack Integration]]
 * Data
   * [[Scavenging]]
+  * [[Backup]]
 * [[Authentication]]
   * [[Azure AD Integration]]
 * [[External API]]
