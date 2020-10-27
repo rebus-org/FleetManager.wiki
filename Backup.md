@@ -17,4 +17,8 @@ On-premise Fleet Manager has connection strings for the following types of persi
 +------------------------+-----------------------------------------------------------------------------+ 
 ```
 
+At least the databases/directories containing data from the `master`, `events`, `views`, and `viewblobs` connection strings should be regularly backed up, as they all pertain to the long-time stability and functionality of Fleet Manager.
+
+The databases/directories containing data from the `commands` and `servicebus` connection strings are not as important, as their contents are more ephemeral in nature.
+
 ## Cloud-hosted
