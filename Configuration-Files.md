@@ -118,11 +118,28 @@ Here's an example, including comments:
     }
   },
   "ConnectionStrings": {
+    // Configures persistence for ingested events
+    // 1) Kafka URL, 2) File system directory
     "events": "c:\\data\\fm\\events",
+
+    // Configures persistence for master data
+    // 1) MongoDB connection string, 2) MSSQL connection string
     "master": "mongodb://localhost/fm-local-master",
+
+    // Configures persistence for persistent projections
+    // 1) MongoDB connection string, 2) File system directory (via LiteDB)
     "views": "mongodb://localhost/fm-local-views",
+
+    // Configures persistence for server-sent commands to Rebus instances
+    // 1) MongoDB connection string, 2) File system directory
     "commands": "mongodb://localhost/fm-local-commands",
+
+    // Configures persistence for "blob" data
+    // 1) Azure Storage Account connection string, 2) File system directory
     "viewblobs": "c:\\data\\fm\\blobs",
+
+    // Configures queueing system to use for internal communication
+    // 1) Azure Service Bus connection string, 2) File system directory
     "servicebus": "c:\\data\\fm\\bus"
   }
 }
