@@ -22,5 +22,6 @@ Areas
 On-premise
 * [[Configuration Files]]
 * [[Installation]]
+  * [[Updating an existing installation]]
   * [[Legacy Installation]]
 * [[Logging]]
