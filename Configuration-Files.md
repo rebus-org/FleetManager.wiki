@@ -88,9 +88,13 @@ Here's an example, including comments:
       // set to a) a hostname of an SMTP server, or b) a directory path of a local email pickup directory
       "host": "c:\\data\\fm\\emails",
       "port": 25,
+      // optional: configures SMTP login credentials
       "user": "",
       "pass": "",
-      "tlsenabled": true
+      // optional: specifies whether TLS should be enabled
+      "tlsenabled": true,
+      // optional: configures the sender address used when sending emails
+      "sender": "fleetmanager@yourdomain.com"
     },
     // configures which URL Fleet Manager should listen on
     "listenUrl": "http://MHG-PC:11011",
