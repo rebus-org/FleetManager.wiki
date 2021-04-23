@@ -20,7 +20,7 @@ Areas
 * [[External API]]
 
 On-premise
-* [[Configuration Files]]
+* [[Configuration]]
 * [[Installation]]
   * [[Updating an existing installation]]
   * [[Legacy Installation]]
