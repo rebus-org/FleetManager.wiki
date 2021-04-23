@@ -155,3 +155,7 @@ Here's an example, including comments:
 ```
 
 ## 4. Configuring Fleet Manager with environment variables
+
+All of the keys present in [Fleet Manager's configuration file](#3-fleet-managers-configuration-file) have correponding environment variables prefixed with `FM_`.
+
+E.g. to configure the events database connection string with an environment variable, set the variable `FM_CONNECTIONSTRINGS__EVENTS` to a value.
