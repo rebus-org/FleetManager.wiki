@@ -6,7 +6,9 @@ Three configuration files are relevant, when we're talking about Fleet Manager:
 
 We'll walk through them one by one here. 🙂 Fleet Manager can also pick up
 
-4. [Configuration from environment variables]()
+4. [Configuration from environment variables](#4-configuring-fleet-manager-with-environment-variables)
+
+which is useful if you intend to host it in a Docker container.
 
 
 ## 1. The installer's configuration file
