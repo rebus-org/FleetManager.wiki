@@ -4,7 +4,10 @@ Three configuration files are relevant, when we're talking about Fleet Manager:
 1. [The FM CLI configuration file: `fm.appsettings.json`](#2-the-fm-cli-configuration-file)
 1. [Fleet Manager's configuration file: `appsettings.json`](#3-fleet-managers-configuration-file)
 
-We'll walk through them one by one here. 🙂
+We'll walk through them one by one here. 🙂 Fleet Manager can also pick up
+
+4. [Configuration from environment variables]()
+
 
 ## 1. The installer's configuration file
 
@@ -148,3 +151,5 @@ Here's an example, including comments:
   }
 }
 ```
+
+## 4. Configuring Fleet Manager with environment variables
