@@ -19,7 +19,7 @@ Areas
   * [[Azure AD Integration]]
 * [[External API]]
 
-On-premise
+Self-hosted (on-premise/Docker)
 * [[Configuration]]
 * [[Installation]]
   * [[Updating an existing installation]]
