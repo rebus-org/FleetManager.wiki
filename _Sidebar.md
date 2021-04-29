@@ -24,4 +24,5 @@ Self-hosted (on-premise/Docker)
 * [[Installation]]
   * [[Updating an existing installation]]
   * [[Legacy Installation]]
+  * [[Setting up admin user]]
 * [[Logging]]
