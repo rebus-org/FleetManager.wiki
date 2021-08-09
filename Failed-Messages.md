@@ -51,14 +51,11 @@ In case you're curious, you can inspect the headers
 
 ![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/failed-messages/message-details-2.png)
 
-see the entire captured details about the exception (which is an `AggregateException` consisting of all exceptions captured from each delivery attempt)
+and see the entire captured details about the exception (which is an `AggregateException` consisting of all exceptions captured from each delivery attempt)
 
 ![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/failed-messages/message-details-3.png)
 
-and you can even see a sequence diagram (currently showing the 5 delivery attempts)
-
-![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/failed-messages/message-details-4.png)
-
+Hopefully this will give you enough information to diagnose what went wrong, check that the error has gone away or deploy a cure, and then use Fleet Manager to deliver the failed messages back to their source queues.
 
 ---
 1. Only unencrypted messages with a JSON or XML payload (correctly declared by `rbs2-content-type` header) can be decoded. Other payloads will not show up.
