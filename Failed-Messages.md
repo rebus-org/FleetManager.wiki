@@ -17,7 +17,7 @@ where `DeadLetteringStrategy` can be one of the following:
 * `StoreInErrorQueue`: Failed messages are stored in an ordinary message queue (this is the default when not using the plugin)
 * `StoreInFleetManagerAndErrorQueue`: Combination of the two options above, meaning that a failed message can be found in both places
 
-## Delivery attemts
+## Delivery attempts
 
 Your normal delivery attempts will be executed as you're used to – the plugin only replaces what happens AFTER all delivery attempts are executed (possibly including 2nd level retries), and Rebus decides that the message is poisonous.
 
