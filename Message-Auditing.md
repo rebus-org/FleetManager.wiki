@@ -3,18 +3,21 @@ This feature enables archival of all messages that are successfully handled by a
 ## Configuration
 
 It must be enabled on a per-Rebus-instance basis like this:
-```csharp
-Configure.With(...)
-    .(...)
-    .Options(o => {
-        var settings = new FleetManagerSettings(
-            messageAuditingLevel: MessageAuditingLevel.Full
-        );
 
-        o.EnableFleetManager(..., settings);
-    })
-    .Start();
+```csharp
+services.AddRebus(
+    configure => configure
+        .(...)
+        .Options(o => {
+            var settings = new FleetManagerSettings(
+                messageAuditingLevel: MessageAuditingLevel.Full
+            );
+
+            o.EnableFleetManager(..., settings);
+        })
+);
 ```
+
 where `MessageAuditingLevel.Full` is the setting to make note of, as it defaults to `MessageAuditingLevel.Meta`, which does NOT include message payloads.
 
 Setting the auditing level to `MessageAuditingLevel.Meta` simply means that Fleet Manager gets to record the headers of all successfully handled messages, which it can use to construct a sequence diagram to show on a failed message.
