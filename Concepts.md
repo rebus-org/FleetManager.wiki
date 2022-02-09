@@ -50,6 +50,6 @@ _Fleet Manager changes that!_
 
 The plugin will, when you `EnableFleetManager`, install itself as the default way to handle poison messages in your Rebus instance. This means that messages will no longer be stored in a dead-letter queue, they will be saved in Fleet Manager instead!
 
-Poison messages are saved in Fleet Manager with an at-least-once delivery guarantee, and Fleet Manager does deduplication based on the message ID, so failed messages are guaranteed to be handled with exactly-once semantics.
+Poison messages are saved in Fleet Manager with an at-least-once delivery guarantee, and Fleet Manager does deduplication based on the message ID and the source queue name, so failed messages are guaranteed to be handled with exactly-once semantics.
 
 This means that your poison messages can be seen in Fleet Manager – and you can even return them to their source queues (or any other queue known to Fleet Manager) from the UI.
