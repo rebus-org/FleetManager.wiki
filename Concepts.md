@@ -19,13 +19,25 @@ _Each Rebus instance configured to forward events to Fleet Manager will forward 
 
 ## Plugin
 
-"The plugin" is what makes it possible for a Rebus instance to connect with Fleet Manager. You configure the plugin by installing [the Rebus.FleetManager NuGet package](https://www.nuget.org/packages/Rebus.FleetManager), and then you call the `EnableFleetManager` extension method (with at least a URL and an API key) somewhat like this
+"The plugin" is what makes it possible for a Rebus instance to connect with Fleet Manager. You configure the plugin by installing [the Rebus.FleetManager NuGet package](https://www.nuget.org/packages/Rebus.FleetManager), and then you call the `EnableFleetManager` extension method (with at least a URL and an API key) somewhat like this (if you're using Microsoft DI):
+
+```csharp
+services.AddRebus(
+    configure => configure
+        .(...)
+        .Options(o => o.EnableFleetManager(url, apiKey))
+);
+```
+
+or like this (if you're using a container adapter for an older DI container):
+
 ```csharp
 Configure.With(...)
     .(...)
     .Options(o => o.EnableFleetManager(url, apiKey))
     .Start();
 ```
+
 and then that instance will report various things to Fleet Manager.
 
 You can read more about configuring the plugin here: [[Configuring the Fleet Manager Plugin]]
