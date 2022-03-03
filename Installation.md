@@ -4,11 +4,11 @@ This guide is about doing an on-premise installation of Fleet Manager, i.e. how 
 
 Fleet Manager comes in the form of a self-contained 64 bit Windows executable OR a Linux (Debian)-based Docker image. It's based on modern .NET, so its main executable is an executable file, which is also capable of being served from an IIS or as an Azure App Service application, if you're on a Windows platform. Moreover, it has Windows Service integration and is self-installable via the command line.
 
-## Here's how to install it on Linux
+## Here's how to install it on Linux 🐧
 
 Host a container based on the Docker image from DockerHub (tag: `mookid8000/fleetmanager`) however you like to host your containers. And then check out [the configuration page about how to configure it with environment variables][Configuration#4-configuring-fleet-manager-with-environment-variables] on how to configure it.
 
-## Here's how to install it on Windows
+## Here's how to install it on Windows 🪟
 
 1. [Download the installer CLI](#1-download-the-installer-cli)
 1. [Use installer CLI to extract the downloaded binary to a location on your machine](#2-use-installer-cli-to-extract-the-downloaded-binary-to-a-location-on-your-machine)
