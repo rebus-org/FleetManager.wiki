@@ -2,9 +2,13 @@ This guide is about doing an on-premise installation of Fleet Manager, i.e. how 
 
 > ⚠ Please note that Fleet Manager versions up to and including 3 are based on .NET 4.6.2 and are installed in a different way than described here. Please see the [[Legacy Installation]] page for the instructions on how to maintain a legacy installation.
 
-Fleet Manager comes in the form of a self-contained 64 bit Windows executable. It's based on ASP.NET Core, so its main executable is an .exe, which is also capable of being served from an IIS or as an Azure App Service application. Moreover, it has Windows Service integration and is self-installable via the command line.
+Fleet Manager comes in the form of a self-contained 64 bit Windows executable OR a Linux (Debian)-based Docker image. It's based on modern .NET, so its main executable is an executable file, which is also capable of being served from an IIS or as an Azure App Service application, if you're on a Windows platform. Moreover, it has Windows Service integration and is self-installable via the command line.
 
-Here's how to install it:
+## Here's how to install it on Linux
+
+Host a container based on the Docker image from DockerHub (tag: `mookid8000/fleetmanager`) however you like to host your containers. And then check out [the configuration page about how to configure it with environment variables][Configuration#4-configuring-fleet-manager-with-environment-variables] on how to configure it.
+
+## Here's how to install it on Windows
 
 1. [Download the installer CLI](#1-download-the-installer-cli)
 1. [Use installer CLI to extract the downloaded binary to a location on your machine](#2-use-installer-cli-to-extract-the-downloaded-binary-to-a-location-on-your-machine)
@@ -13,7 +17,7 @@ Here's how to install it:
 
 On this page, we'll go through the steps in greater detail... but first, a few words about the
 
-## Requirements
+### Requirements
 
 * Server with a minimum of 8 GB ram, preferably 16 GB.
 * Access to MongoDB server OR Microsoft SQL Server.
@@ -22,13 +26,13 @@ On this page, we'll go through the steps in greater detail... but first, a few w
 
 That wasn't too bad... now, let's go through the steps one at a time:
 
-## Installation process
+### Installation process
 
 This guide describes how to initially download and install Fleet Manager. If you're looking for instructions on how to update an existing installations, please check out the page [[Updating an existing installation]].
 
 Here goes – first, you'll need to
 
-### 1. Download the installer CLI
+#### 1. Download the installer CLI
 
 Here's a link to the installers: https://github.com/rebus-org/FleetManager/tree/master/installers – download the most recent one, and unzip it to a location on the machine you intend to install Fleet Manager on.
 
@@ -118,7 +122,7 @@ which means that you're good to go 🙂
 
 
 
-### 2. Use installer CLI to extract the downloaded binary to a location on your machine
+#### 2. Use installer CLI to extract the downloaded binary to a location on your machine
 
 Open up a console in the directory where you've unzipped the Fleet Manager installer and use the `list` command to list all of the available binaries:
 ```dos
@@ -204,7 +208,7 @@ We COULD accept that by pressing Y, but let's just press N for now and execute t
 
 
 
-### 3. Use installer CLI to configure your local installation
+#### 3. Use installer CLI to configure your local installation
 
 First, ensure that the `fmpath` variable points to the Fleet Manager installation you wish to configure (e.g. `C:\apps\fleetmanager`):
 ```dos
@@ -230,7 +234,7 @@ In most cases, it will help you configure all of the necessary settings. After h
 You can read more about the configuration files on the page about [[Configuration Files]]
 
 
-### 4. Use installer CLI to register it as a Windows Service
+#### 4. Use installer CLI to register it as a Windows Service
 
 When you are fairly certain that you've configured everything correctly, you can register Fleet Manager as a Windows Service by using the installer.
 
