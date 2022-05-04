@@ -1,7 +1,9 @@
-Start out
+Overview
 
 * [[Introduction]]
 * [[Concepts]]
+* [[Changelog]]
+* [[Important Security Bulletins]]
 
 Areas
 * [[Connecting Rebus Instances]]
