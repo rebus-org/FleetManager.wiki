@@ -1,3 +1,8 @@
+## 4.21.0
+
+Better graphical visulation of subscriptions + ability to filter queues/topics.
+
+
 ## 4.20.0 
 
 We have recorded calls to await bus.Subscribe / await bus.Unsubscribe for a couple of versions of the driver now, and this version of Fleet Manager is now capable of displaying topics and bound queues in a table, as well as in a simple graphical visualization.
