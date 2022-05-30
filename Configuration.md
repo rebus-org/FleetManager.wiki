@@ -144,11 +144,11 @@ Here's an example, including comments:
     "commands": "mongodb://localhost/fm-local-commands",
 
     // Configures persistence for "blob" data
-    // 1) Azure Storage Account connection string, 2) File system directory
+    // 1) Azure Storage Account connection string, 2) File system directory, 3) Amazon S3 connection string(*1)
     "viewblobs": "c:\\data\\fm\\blobs",
 
     // Configures queueing system to use for internal communication
-    // 1) Azure Service Bus connection string, 2) File system directory
+    // 1) Azure Service Bus connection string, 2) File system directory, 3) Amazon SQS connection string(*1)
     "servicebus": "c:\\data\\fm\\bus"
   }
 }
@@ -159,3 +159,7 @@ Here's an example, including comments:
 All of the keys present in [Fleet Manager's configuration file](#3-fleet-managers-configuration-file) have correponding environment variables prefixed with `FM_` (`F` `M` underscore) and `__` (two underscores) used for nesting (casing insensitive).
 
 E.g. to configure the events database connection string with an environment variable, set the variable `FM_CONNECTIONSTRINGS__EVENTS` to a value. Or, to set the SMTP host, use the environment variable `FM_APPSETTINGS__SMTP__HOST`.
+
+## 5. Footnotes
+
+(*1): Amazon connection strings are expected to configure basic AWS credentials by specifying ;-separated key-value pairs with the necessary values. For S3, `AccessKey`, `SecretKey`, `Region`, and `BucketName` must be provided. For SQS, `AccessKey`, `SecretKey`, and `Region` must be provided.
