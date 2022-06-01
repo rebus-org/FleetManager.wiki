@@ -150,7 +150,21 @@ Here's an example, including comments:
     // Configures queueing system to use for internal communication
     // 1) Azure Service Bus connection string, 2) File system directory, 3) Amazon SQS connection string(*1)
     "servicebus": "c:\\data\\fm\\bus"
-  }
+  },
+
+  // optional section that configures the installation to accept Azure AD-based auth
+  "AzureAd": {
+    // tenant ID and client ID must match those in your app registration
+    "TenantId": "f57829ae-c213-4ca4-9063-84e071394dd2",
+    "ClientId": "b2e93f5b-5c86-43c4-8cfb-9a2476395a09",
+
+    // the domain must match the ending of your email addresses, so e.g. to accept "mogens@my-domain-name.com" you'd write this:
+    "Domain": "my-domain-name.com",
+
+    // if you have additional users (e.g. guest users) in your AD, you can add them here:
+    "AdditionalEmails": "mookid8000@gmail.com; rebusfm@gmail.com", "..."
+  } 
+
 }
 ```
 
