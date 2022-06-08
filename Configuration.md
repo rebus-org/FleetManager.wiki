@@ -162,7 +162,17 @@ Here's an example, including comments:
     "Domain": "my-domain-name.com",
 
     // if you have additional users (e.g. guest users) in your AD, you can add them here:
-    "AdditionalEmails": "mookid8000@gmail.com; rebusfm@gmail.com", "..."
+    "AdditionalEmails": "mookid8000@gmail.com; rebusfm@gmail.com",
+
+    // optional element: indicates group IDs that should be automatically treated as member/admin roles on all teams
+    "Roles": {
+      // users that belong to this group will automatically become members of all teams
+      "MemberGroupId": "2acf0c81-47b9-4fb2-9ea7-df44fefd7d78",
+      // users that belong to this group will automatically become admins of all teams
+      "AdminGroupId": "f50fbf9f-797f-4b55-92ea-ca1eb4bdcbc7"
+
+      // users that do NOT belong to either group will be DENIED access to all teams
+    }
   } 
 
 }
