@@ -184,6 +184,19 @@ All of the keys present in [Fleet Manager's configuration file](#3-fleet-manager
 
 E.g. to configure the events database connection string with an environment variable, set the variable `FM_CONNECTIONSTRINGS__EVENTS` to a value. Or, to set the SMTP host, use the environment variable `FM_APPSETTINGS__SMTP__HOST`.
 
+### Special note about the license
+
+Just to be entirely clear about this, because the license part is nested deeper than the other settings: To configure the license using environment variables, you'll need to provide the following settings:
+
+```
+FM_APPSETTINGS__LICENSE__DOCUMENT__ID
+FM_APPSETTINGS__LICENSE__DOCUMENT__LICENSEE__NAME
+FM_APPSETTINGS__LICENSE__DOCUMENT__LICENSEE__VAT
+FM_APPSETTINGS__LICENSE__DOCUMENT__ISSUEDON
+FM_APPSETTINGS__LICENSE__SIGNATURE
+```
+
+
 ## 5. Footnotes
 
 (*1): Amazon connection strings are expected to configure basic AWS credentials by specifying ;-separated key-value pairs with the necessary values. For S3, `AccessKey`, `SecretKey`, `Region`, and `BucketName` must be provided. For SQS, `AccessKey`, `SecretKey`, and `Region` must be provided.
