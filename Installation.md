@@ -21,8 +21,8 @@ On this page, we'll go through the steps in greater detail... but first, a few w
 
 * Server with a minimum of 8 GB ram, preferably 16 GB.
 * Access to MongoDB server OR Microsoft SQL Server.
-* Access to local file system OR Azure Storage Account.
-* Message Queueing (MSMQ) enabled OR access to file system OR Azure Service Bus for messaging.
+* Access to local file system OR Azure Storage Account OR Amazon S3 Bucket.
+* Message Queueing (MSMQ) enabled OR access to file system OR Azure Service Bus OR Amazon SQS for messaging.
 
 That wasn't too bad... now, let's go through the steps one at a time:
 
