@@ -8,6 +8,8 @@ Fleet Manager comes in the form of a self-contained 64 bit Windows executable OR
 
 Host a container based on the Docker image from DockerHub (tag: `mookid8000/fleetmanager`) however you like to host your containers. And then check out [the configuration page about how to configure it with environment variables](https://github.com/rebus-org/FleetManager/wiki/Configuration#4-configuring-fleet-manager-with-environment-variables) on how to configure it.
 
+You can see here how [a Fleet Manager Docker Compose file][Docker Compose file] could look.
+
 ## Here's how to install it on Windows 🪟
 
 1. [Download the installer CLI](#1-download-the-installer-cli)
