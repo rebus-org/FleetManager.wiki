@@ -1,3 +1,7 @@
+Here's an example of a Docker Compose file for Fleet Manager. 🐳 
+
+It assumes that it has access to external MongoDB on `mongodb://your-mongo-host` and external Kafka on `tcp://your-kafka-host`, but these connections may be set to other types of connection strings to use other types of persistence, and the configured types of persistence may of course also be included as services in the file as well, if you like.
+
 ```yaml
 version: "3"
 
