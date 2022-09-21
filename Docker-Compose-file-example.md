@@ -7,7 +7,7 @@ version: "3"
 
 services:
   web:
-    image: "mookid8000/fleetmanager:4.28.2"
+    image: "mookid8000/fleetmanager:4.28.6"
     restart: "unless-stopped"
     ports: 
       - "5000:5000" 
