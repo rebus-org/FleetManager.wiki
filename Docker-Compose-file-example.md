@@ -6,7 +6,7 @@ It assumes that it has access to external MongoDB on `mongodb://your-mongo-host`
 version: "3"
 
 services:
-  web:
+  fleetmanager:
     image: "mookid8000/fleetmanager:4.28.6"
     restart: "unless-stopped"
     ports: 
