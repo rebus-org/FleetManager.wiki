@@ -11,6 +11,12 @@ services:
     restart: "unless-stopped"
     ports: 
       - "5000:5000" 
+    volumes:
+      - servicebus_directory:/usr/share/servicebus
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "50m"
     environment:
       # Listen URL - should correspond to mapped port above
       FM_APPSETTINGS__LISTENURL: "http://+:5000"
@@ -68,8 +74,6 @@ services:
       FM_APPSETTINGS__SMTP__PORT: "587"
       FM_APPSETTINGS__SMTP__USER: "some-user-name"
       FM_APPSETTINGS__SMTP__PASS: "your-smtp-password"
-    volumes:
-      - servicebus_directory:/usr/share/servicebus
 
 volumes:
   servicebus_directory:
