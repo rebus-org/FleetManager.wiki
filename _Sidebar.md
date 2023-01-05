@@ -9,6 +9,7 @@ Areas
 * [[Connecting Rebus Instances]]
 * [[Configuring the Fleet Manager Plugin]]
 * [[Failed Messages]]
+* [[Delayed Messages]]
 * [[Message Auditing]]
 * Alerts
   * [[Notification Groups]]
