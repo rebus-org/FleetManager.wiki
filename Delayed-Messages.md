@@ -12,3 +12,5 @@ services.AddRebus(
 ```
 
 Even though some transports (like Azure ServiceBus, Amazon SQS, ...) have this capability natively, using Fleet Manager to store deferred messages has the added benefit that the messages become visible and can be inspected.
+
+(more doco soon 😉)
