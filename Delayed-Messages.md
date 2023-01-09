@@ -13,4 +13,6 @@ services.AddRebus(
 
 Even though some transports (like Azure ServiceBus, Amazon SQS, ...) have this capability natively, using Fleet Manager to store deferred messages has the added benefit that the messages become visible and can be inspected.
 
-(more doco soon 😉)
+⚠️ It has a downside too, though: It's nowhere nearly as performant as the native message delay mechanisms built into the transports, so you probably don't want to use it, if you need to schedule 100s or 1000s of messages to be delivered at about the same time.
+
+In other words: Use Fleet Manager as the timeout manager, when you need to schedule a limited number of messages to be delivered, e.g. < 100 within each couple of minutes, and you want to be able to see them in Fleet Manager.
