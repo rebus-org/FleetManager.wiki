@@ -1,5 +1,9 @@
 As Fleet Manager avoids *deleting* data in most cases (e.g. when you hide queues/machines, archive failed messages, etc), Fleet Manager will periodically reclaim storage space by scavenging various areas of the application in the background.
 
+In other words: Most things DO end up being deleted, only after starying soft-deleted for a period of time, within which it's usually possible (although not always super-easy) to undelete them.
+
+This page puts a few words on the soft-delete strategy for different things.
+
 ## Alerts
 
 ### Alerts
