@@ -10,8 +10,10 @@ To start using your own Azure AD to authenticate users for Fleet Manager, you ne
 2. Configure redirect URI and token type
 3. Provide IDs
 4. Maybe some additional stuff
+5. Maybe add a client secret
 
 This page will walk you through the steps.
+
 
 ## 1. Create an App Registration
 
@@ -22,6 +24,7 @@ An "App Registration" in AD is an area dedicated to one specific application, wh
 You don't _have_ to, but giving it a nice picture doesn't hurt. 🙂 
 
 ![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/auth/ad2.png)
+
 
 ## 2. Configure redirect URI and token type
 
@@ -50,6 +53,7 @@ When it's done, Fleet Manager must be configured with appropriate Azure AD auth 
 
 If you're on the cloud-hosted Fleet Manager, simply get in touch and we'll set it up for you. 🙂 
 
+
 ## 4. Maybe some additional stuff
 
 When a user initially logs in using your Azure AD, there's no privileges assigned to the user. There's basically three ways to handle new users:
@@ -59,6 +63,7 @@ When a user initially logs in using your Azure AD, there's no privileges assigne
 3. Make user member of teams found by mapping Azure AD groups to Fleet Manager teams
 
 Let's walk them through.
+
 
 ### 1. Leave them without privileges
 
@@ -91,3 +96,14 @@ In the right side of the screen you click "Add groups claim" and put a checkmark
 Lastly, you'll need to provide Rebus FM with information about which Azure AD group IDs should map to which Fleet Manager team. Finding the group IDs is easy enough, just go to each group and copy the "Object Id":
 
 ![](https://raw.githubusercontent.com/rebus-org/FleetManager/master/img/auth/ad12.png)
+
+
+## 5. Maybe add a client secret
+
+If you use Fleet Manager's ability to map Azure AD group memberships to Fleet Manager teams and roles, and you have users that belong to 6 or more AD groups, then it's necessary to configure Fleet Manager with a client secret.
+
+The reason is that Azure AD will not give Fleet Manager the user's group membership claims when there's 6 or more memberships, it will simple give it one claim saying that "has_groups=true" (e.g. check [this StackOverflow question](https://stackoverflow.com/questions/45501568/azure-jwt-with-property-hasgroups-true-instead-of-groups-property-object)).
+
+To figure out which groups a logged-in user belongs to, Fleet Manager can query the Graph API to retrieve the group IDs – it just needs a client secret to do so.
+
+Also, you will need to add the "Directory.Read.All" permission under "API permissions" on the app registration.
