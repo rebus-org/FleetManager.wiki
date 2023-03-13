@@ -140,7 +140,7 @@ Here's an example, including comments:
     "views": "mongodb://localhost/fm-local-views",
 
     // Configures persistence for server-sent commands to Rebus instances
-    // 1) MongoDB connection string, 2) File system directory
+    // 1) MongoDB connection string, 2) File system directory, 3) MSSQL connection string
     "commands": "mongodb://localhost/fm-local-commands",
 
     // Configures persistence for "blob" data
