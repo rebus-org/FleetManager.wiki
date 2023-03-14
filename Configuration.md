@@ -128,7 +128,7 @@ Here's an example, including comments:
   },
   "ConnectionStrings": {
     // Configures persistence for ingested events
-    // 1) Kafka URL, 2) File system directory
+    // 1) Kafka URL, 2) File system directory (single-process installations only!), 3) Azure Storage Account connection string (single-process installations only!)
     "events": "c:\\data\\fm\\events",
 
     // Configures persistence for master data
