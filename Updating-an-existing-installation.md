@@ -1,3 +1,5 @@
+This information applies to the Windows version of Fleet Manager only. Updating a Docker-based installation can be done simply by referencing the right tag in your Docker Compose file (or whatever you use to orchestrate your containers).
+
 To update an existing installation, open up your preferred console in the location where you've extracted the installer CLI (e.g. `C:\apps\fminstaller`, if you've followed the instructions on the [[Installation]] page).
 
 You should be able to type
