@@ -6,12 +6,10 @@ The webhook will be called with the verb `POST` and the HTTP header `Content-Typ
 
 The body of the request will be a JSON object containing the following fields:
 
-```
+
 * `messageId`: The ID of the message that failed
 * `sourceQueueName`: The queue the message came from
 * `messageType`: The type name of the message 
 * `errorDetails`: Full error details collected by Fleet Manager
 * `accountId`: The ID of the relevant account
 * `accountName`: The name of the relevant account
-
-```
