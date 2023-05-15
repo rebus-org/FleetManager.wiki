@@ -13,3 +13,5 @@ The body of the request will be a JSON object containing the following fields:
 * `errorDetails`: Full error details collected by Fleet Manager
 * `accountId`: The ID of the relevant account
 * `accountName`: The name of the relevant account
+* `showMessageUrl`: Deep link to the failed message in Fleet Manager
+* `showAlertUrl`: Deep link to the associated alert in Fleet Manager
