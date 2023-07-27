@@ -124,6 +124,8 @@ Here's an example, including comments:
           "Vat": "CC-48398235t74tm74"
         },
         "IssuedOn": "20190523"
+        // if your license is a TRIAL license, it'll have the "Expiry" field as well
+        // , "Expiry": "20200101"
       },
       "Signature": "4mt85n85ny5m74m5hm5hg758hg758h4g785h47ghhy=="
     }
