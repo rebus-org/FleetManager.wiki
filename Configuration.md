@@ -37,6 +37,8 @@ Its contents look somewhat like this:
 }
 ```
 
+(possibly including an `Expiry` field at the same level as `IssuedOn`, if the license you have is a TRIAL license).
+
 When the installer needs to download new Fleet Manager binaries, it will use the license to acquire a token, which it will then use to download the necessary files.
 
 The installer will also automatically inject the license into Fleet Manager's configuration, when running the configuration wizard.
@@ -196,6 +198,7 @@ FM_APPSETTINGS__LICENSE__DOCUMENT__ISSUEDON
 FM_APPSETTINGS__LICENSE__SIGNATURE
 ```
 
+(possibly including `FM_APPSETTINGS__LICENSE__DOCUMENT__EXPIRY`, if your license is a TRIAL license)
 
 ## 5. Footnotes
 
