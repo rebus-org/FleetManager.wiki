@@ -1,3 +1,7 @@
+## 4.47.0
+
+Updated all dependencies to latest versions. Fixed bug alert dispatch, so notification groups are properly targeted.
+
 ## 4.34.0
 
 Fleet Manager can now work as a "timeout manager", i.e. it can serve as the persistence required for Rebus to be able to defer messages ("send them into the future") regardless of which transport you're using.
@@ -6,7 +10,7 @@ It requires Rebus.FleetManager plugin version 7.0.0-b03 (at least), because it r
 
 ## 4.21.0
 
-Better graphical visulation of subscriptions + ability to filter queues/topics.
+Better graphical visualization of subscriptions + ability to filter queues/topics.
 
 
 ## 4.20.0 
