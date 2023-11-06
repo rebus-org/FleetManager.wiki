@@ -17,6 +17,8 @@ Typically, you want at least one Account for each environment (like development/
 
 _Each Rebus instance configured to forward events to Fleet Manager will forward its events to a specific account!_ – which one is determined by an account ID embedded in the API key you use to configure the plugin.
 
+⚠️ Please be aware that all Rebus instances connected to a specific account MUST BE CONNECTED TO THE SAME MESSAGE BROKER INSTANCE, otherwise Fleet Manager's message retry mechanism and delayed messages functionality will not work as expected. In other words, any Rebus instance connected to an account must be able to reach any other Rebus instance via its input queue.
+
 ## Plugin
 
 "The plugin" is what makes it possible for a Rebus instance to connect with Fleet Manager. You configure the plugin by installing [the Rebus.FleetManager NuGet package](https://www.nuget.org/packages/Rebus.FleetManager), and then you call the `EnableFleetManager` extension method (with at least a URL and an API key) somewhat like this (if you're using Microsoft DI):
