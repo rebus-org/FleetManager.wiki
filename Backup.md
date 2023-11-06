@@ -22,3 +22,5 @@ At least the databases/directories containing data from the `master`, `events`, 
 The databases/directories containing data from the `commands` and `servicebus` connection strings are not as important, as their contents are more ephemeral in nature.
 
 ## Cloud-hosted
+
+If you're using the cloud-hosted version of Fleet Manager, data will automatically be backed up.
