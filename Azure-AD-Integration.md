@@ -104,6 +104,4 @@ If you use Fleet Manager's ability to map Azure AD group memberships to Fleet Ma
 
 The reason is that Azure AD will not give Fleet Manager the user's group membership claims when there's 6 or more memberships, it will simple give it one claim saying that "has_groups=true" (e.g. check [this StackOverflow question](https://stackoverflow.com/questions/45501568/azure-jwt-with-property-hasgroups-true-instead-of-groups-property-object)).
 
-To figure out which groups a logged-in user belongs to, Fleet Manager can query the Graph API to retrieve the group IDs – it just needs a client secret to do so.
-
-Also, you will need to add the "Directory.Read.All" permission under "API permissions" on the app registration.
+To figure out which groups a logged-in user belongs to, Fleet Manager can query the Graph API to retrieve the group IDs – it just needs a client secret to do so (requires the permission/scope "User.Read" under Microsoft Graph on the API Permissions tab).
