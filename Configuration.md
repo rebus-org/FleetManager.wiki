@@ -101,7 +101,9 @@ Here's an example, including comments:
       // optional: specifies whether TLS should be enabled
       "tlsenabled": true,
       // optional: configures the sender address used when sending emails
-      "sender": "fleetmanager@yourdomain.com"
+      "sender": "fleetmanager@yourdomain.com",
+      // optional: configures whether accounts should optimize message retries by default
+      "optimizeMessageRetriesByDefault": "false"
     },
     // configures which URL Fleet Manager should listen on
     "listenUrl": "http://MHG-PC:11011",
