@@ -99,7 +99,7 @@ volumes:
 
 ---
 
-If you happen to get a `System.UnauthorizedAccessException` when starting up Fleet Manager, it's might be because you have upgraded from version 4.78.* of Fleet Manager to 4.80.1 or later. The exception might look like this:
+If you happen to get a `System.UnauthorizedAccessException` when starting up Fleet Manager, it's might be because you have upgraded from version 4.76.0 or an earlier version of Fleet Manager to 4.80.1 or later. The exception might look like this:
 
 ```
 System.AggregateException: Could not verify write access to directory /data/events after 10 attempts (Access to the path '/data/events/.topos-test-file' is denied.) (Access to the path '/data/events/.topos-test-file' is denied.) (Access to the path '/data/events/.topos-test-file' is denied.) (Access to the path '/data/events/.topos-test-file' is denied.) (Access to the path '/data/events/.topos-test-file' is denied.) (Access to the path '/data/events/.topos-test-file' is denied.) (Access to the path '/data/events/.topos-test-file' is denied.) (Access to the path '/data/events/.topos-test-file' is denied.) (Access to the path '/data/events/.topos-test-file' is denied.) (Access to the path '/data/events/.topos-test-file' is denied.)
