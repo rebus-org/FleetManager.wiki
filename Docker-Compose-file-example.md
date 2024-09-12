@@ -5,8 +5,6 @@ It assumes that it has access to external MongoDB on `mongodb://your-mongo-host`
 ⚠ A NOTE ON BASE IMAGES: Since version 4.80.1 the Fleet Manager image has been based on [a chiseled image from Microsoft](https://devblogs.microsoft.com/dotnet/announcing-dotnet-chiseled-containers/), which drastically reduces the attack surface. It also means that the Fleet Manager hosting process will be running as UID 1654, which is the reason why the `init_fleetmanager` service is necessary – it'll simply run as a preburner to ensure that the user with UID 1654 has the necessary access rights to the relevant volumes. Please adapt as required for your particular needs.
 
 ```yaml
-version: "3"
-
 services:
   init_fleetmanager:
     image: "ubuntu"
