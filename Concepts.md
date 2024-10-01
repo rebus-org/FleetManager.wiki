@@ -9,9 +9,11 @@ Team members can have one of two roles:
 1. Member – can only view information on the team
 1. Administrator – can create accounts, invite other members, and promote members from Member to Administrator
 
+All team members can retry messages, archive them, edit alert rules, etc.
+
 ## Accounts
 
-Accounts in Fleet Manager are whatever you want them to be 🙂 they're essentially a namespace, as every queue, machine, message ID etc. is assumed to exist within an account.
+Accounts in Fleet Manager are namespaces for queues and machines, as every queue and machine is identified by its name within an account.
 
 Typically, you want at least one Account for each environment (like development/test/staging/production) you have, but you might also want Accounts for each application you have running if they're comprised of many bus instances/queues/machines.
 
