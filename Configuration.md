@@ -130,7 +130,10 @@ Here's an example, including comments:
         // , "Expiry": "20200101"
       },
       "Signature": "4mt85n85ny5m74m5hm5hg758hg758h4g785h47ghhy=="
-    }
+    },
+    // when the "events" connection string is for Kafka, you may configure SASL_SSL key/secret here
+    "confluentCloudKey": "",
+    "confluentCloudSecret": "",
   },
   "ConnectionStrings": {
     // Configures persistence for ingested events
