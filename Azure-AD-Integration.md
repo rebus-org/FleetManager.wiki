@@ -53,7 +53,7 @@ When it's done, Fleet Manager must be configured with appropriate Azure AD auth 
 
 If you're on the cloud-hosted Fleet Manager, simply get in touch and we'll set it up for you. 🙂 
 
-If you're self-hosting, take a look [here][#6-if-youre-self-hosting]
+If you're self-hosting, take a look [here](#6-if-youre-self-hosting)
 
 
 ## 4. Maybe some additional stuff
