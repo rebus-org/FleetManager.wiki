@@ -112,3 +112,29 @@ To figure out which groups a logged-in user belongs to, Fleet Manager can query 
 
 ## 6. If you're self-hosting
 
+To configure Fleet Manager with your Azure AD app, add an "AzureAd" section to the configuration:
+
+```json
+ "AzureAd": {
+   "Domain": "rebus.fm",
+   "TenantId": "0fc5adc7-f217-46e0-928d-f82178416075",
+   "ClientId": "491ddbf0-e8a7-48e7-9a42-678bb3292eb3",
+   "ClientSecret": "DwO8Q~vyfefj84f489384jf8439jigjrioejigroi",
+   "AdditionalEmails": "rebusfm@gmail.com",
+   "Roles": {
+     "MemberGroupId": "246d5c36-fc01-46aa-84a4-7e50a2643752",
+     "AdminGroupId": "97508eed-5235-47f2-ba5b-6c7e5a12207b"
+   }
+ }
+```
+
+* Domain: Configures which email domain to match with these particular Azure AD settings. Can be left empty if you don't want to automatically let users from your domain log in.
+* TenantId: This is the "Directory (tenant) ID" from the app - it will be the same for all apps in your AD.
+* ClientId: This is the "Application (client) ID" from the app - this identifies the app registration.
+* ClientSecret: If your users have more than 6 roles, then Fleet Manager needs the client secret to be able to query Azure AD for all if the roles. The scope "User.Read" is required to do this.
+* AdditionalEmails: List of emails (separated by ;) of additional logins that must be matched to these Azure AD settings. Can be used if you want to allow certain guest accounts to log in as well.
+* Roles (optional):
+	* MemberGroupId: If you would like membership of a specific Azure AD group to grant access to Fleet Manager, specify its ID here(*)
+	* AdminGroupId: If you would like membership of a specific Azure AD group to grant ADMIN access to Fleet Manager, specify its ID here(*)
+
+(*) Please note that the groups functionality requires that Fleet Manager receives the group IDs as a claim when the user is logged in. If a user has more than 6 group membership claims, then Azure AD does not deliver them directly, and Fleet Manager must query Microsoft Graph for them, which requires the presence of a client secret. See [here](https://learn.microsoft.com/en-us/security/zero-trust/develop/configure-tokens-group-claims-app-roles#group-overages) for more information.
