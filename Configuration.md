@@ -134,6 +134,8 @@ Here's an example, including comments:
     // when the "events" connection string is for Kafka, you may configure SASL_SSL key/secret here
     "confluentCloudKey": "",
     "confluentCloudSecret": "",
+    // WARNING: Advanced feature! Overrides the topic used for ingesting events on the producer side, which can be useful in migration scenarios
+    "kafkatopicproduceroverride": "",
   },
   "ConnectionStrings": {
     // Configures persistence for ingested events
@@ -141,15 +143,15 @@ Here's an example, including comments:
     "events": "c:\\data\\fm\\events",
 
     // Configures persistence for master data
-    // 1) MongoDB connection string, 2) MSSQL connection string
+    // 1) MongoDB connection string, 2) MSSQL connection string, 3) PostgreSQL connection string
     "master": "mongodb://localhost/fm-local-master",
 
     // Configures persistence for persistent projections
-    // 1) MongoDB connection string, 2) File system directory (via LiteDB)
+    // 1) MongoDB connection string, 2) File system directory (via LiteDB), 3) PostgreSQL connection string
     "views": "mongodb://localhost/fm-local-views",
 
     // Configures persistence for server-sent commands to Rebus instances
-    // 1) MongoDB connection string, 2) File system directory, 3) MSSQL connection string
+    // 1) MongoDB connection string, 2) File system directory, 3) MSSQL connection string, 4) PostgreSQL connection string
     "commands": "mongodb://localhost/fm-local-commands",
 
     // Configures persistence for "blob" data
@@ -158,7 +160,11 @@ Here's an example, including comments:
 
     // Configures queueing system to use for internal communication
     // 1) Azure Service Bus connection string, 2) File system directory, 3) Amazon SQS connection string(*1)
-    "servicebus": "c:\\data\\fm\\bus"
+    "servicebus": "c:\\data\\fm\\bus",
+
+    // WARNING: Advanced feature! Overrides persistence for ingested events on the producer side, which can be useful in migration scenarios
+    // 1) Kafka URL, 2) File system directory (single-process installations only!), 3) Azure Storage Account connection string (single-process installations only!)
+    "events": "c:\\data\\fm\\events",
   },
 
   // optional section that configures the installation to accept Azure AD-based auth
